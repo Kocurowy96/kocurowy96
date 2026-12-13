@@ -1,7 +1,7 @@
 {
- "key": "224f079",
- "stars": 1,
- "contributions": 232,
+ "key": "a00c455c",
+ "stars": 2,
+ "contributions": 233,
  "repos": 8,
  "followers": 6,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "Rust",
-   1289345
+   1517716
   ],
   [
    "C++",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 24,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -141,10 +104,23 @@
     "today": false
    },
    {
-    "c": 20,
+    "c": 21,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -157,7 +133,7 @@
    "url": "https://github.com/Kocurowy96/OchraOS",
    "text": "OchraOS – a hobby operating system written from scratch in Rust. Linux-compatible kernel ABI: runs Linux binaries natively, with Wine and Steam as long-term goals. x86_64, UEFI.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Rust",
    "topics": [
     "hobby-os",
@@ -177,7 +153,7 @@
    "url": "https://github.com/Kocurowy96/OchraOS",
    "text": "OchraOS – a hobby operating system written from scratch in Rust. Linux-compatible kernel ABI: runs Linux binaries natively, with Wine and Steam as long-term goals. x86_64, UEFI.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Rust",
    "topics": [
     "hobby-os",
