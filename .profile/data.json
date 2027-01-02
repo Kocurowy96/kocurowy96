@@ -1,17 +1,17 @@
 {
- "key": "c492c60a",
+ "key": "c13ae49f",
  "stars": 2,
- "contributions": 298,
+ "contributions": 302,
  "repos": 8,
  "followers": 5,
  "languages": [
   [
    "C",
-   2737711
+   2832765
   ],
   [
    "Rust",
-   2340759
+   2420375
   ],
   [
    "C++",
@@ -136,11 +136,15 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 13,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
